@@ -42,7 +42,7 @@ Here are my programming skills:
 ### IDEs
 
 <p align="left">
-    <img src="https://skillicons.dev/icons?i=visualstudio,idea,rider,androidstudio" title="VisualStudio IntellijIDEA Rider AndroidStudio" />
+    <img src="https://skillicons.dev/icons?i=visualstudio,idea,rider,webstorm,androidstudio" title="VisualStudio IntellijIDEA Rider WebStorm AndroidStudio" />
 </p>
 
 ### DataBases
