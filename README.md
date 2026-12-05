@@ -6,19 +6,19 @@ Here are my programming skills:
 
 ### Front-End
 <p align="left">
-    <img src="https://skillicons.dev/icons?i=html,css,js" title="HTML CSS JavaScript" />
+    <img src="https://skillicons.dev/icons?i=html,css" title="HTML CSS" />
 </p>
 
 ### Back-End
 
 <p align="left">
-    <img src="https://skillicons.dev/icons?i=java,bash,php" title="Java Bash PHP" />
+    <img src="https://skillicons.dev/icons?i=java,php" title="Java PHP" />
 </p>
 
 ### Scripting
 
 <p align="left">
-    <img src="https://skillicons.dev/icons?i=bash" title="Bash" />
+    <img src="https://skillicons.dev/icons?i=js,bash" title="JavaScript Bash" />
 </p>
 
 ### DevOps Tools
