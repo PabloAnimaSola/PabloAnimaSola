@@ -12,13 +12,13 @@ Here are my programming skills:
 ### Back-End
 
 <p align="left">
-    <img src="https://skillicons.dev/icons?i=java,php" title="Java PHP" />
+    <img src="https://skillicons.dev/icons?i=java,php,js" title="Java PHP JavaScript " />
 </p>
 
 ### Scripting
 
 <p align="left">
-    <img src="https://skillicons.dev/icons?i=js,bash" title="JavaScript Bash" />
+    <img src="https://skillicons.dev/icons?i=bash" title="Bash" />
 </p>
 
 ### DevOps Tools
