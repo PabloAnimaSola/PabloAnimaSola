@@ -12,7 +12,7 @@ Here are my programming skills:
 ### Back-End
 
 <p align="left">
-    <img src="https://skillicons.dev/icons?i=java,php,js" title="Java PHP JavaScript " />
+    <img src="https://skillicons.dev/icons?i=java,cs,php,js" title="Java C# PHP JavaScript " />
 </p>
 
 ### Scripting
